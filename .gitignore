@@ -2,8 +2,13 @@
 __pycache__/
 .pytest_cache/
 .ruff_cache/
-.env
 *.pyc
 dist/
 build/
 *.egg-info/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
